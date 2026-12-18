@@ -44,3 +44,11 @@ Email: emilson@unicamp.br
 ## Funding
 
 The author acknowledges support from a CNPq Research Productivity Fellowship.
+
+## Laboratory affiliation
+
+This research software is associated with
+[DeepLab — Geophysics Laboratory](https://github.com/DeepLab-Unicamp),
+Institute of Geosciences, University of Campinas (UNICAMP), Brazil.
+
+[Laboratory website](https://www.ige.unicamp.br/geofisica/)
